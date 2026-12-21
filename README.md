@@ -66,6 +66,7 @@ OpenClaw ships bundled channel plugins. See [`docs/gateway/config-channels`](htt
 
 - [Memory configuration reference](https://docs.openclaw.ai/reference/memory-config) — `agents.defaults.memorySearch.*`, `memory.qmd.*`, `memory.citations`, dreaming.
 - [Plugin: memory-core](https://docs.openclaw.ai/tools/plugin) — Bundled memory plugin powering long-running session recall.
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Tutorials & Guides
 
